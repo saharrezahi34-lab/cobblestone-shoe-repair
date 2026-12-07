@@ -1,0 +1,94 @@
+[
+  {
+    "id": "creve",
+    "name": "Creve Coeur",
+    "address": "11600 Olive Blvd., at Old Ballas (Lower Level), Creve Coeur, MO 63141",
+    "phone": "3149932145",
+    "display": "(314) 993-2145",
+    "hours": {
+      "2": [
+        "09:00",
+        "18:00"
+      ],
+      "3": [
+        "09:00",
+        "18:00"
+      ],
+      "4": [
+        "09:00",
+        "18:00"
+      ],
+      "5": [
+        "09:00",
+        "18:00"
+      ],
+      "6": [
+        "10:00",
+        "15:00"
+      ]
+    },
+    "email": "cobblestoneshoerepair1@gmail.com",
+    "coordinates": {
+      "latitude": 38.6664,
+      "longitude": -90.4402
+    }
+  },
+  {
+    "id": "chesterfield",
+    "name": "Chesterfield",
+    "address": "1718 Clarkson Rd., inside Dierbergs Marketplace, Chesterfield, MO 63017",
+    "phone": "6365321046",
+    "display": "(636) 532-1046",
+    "hours": {
+      "2": [
+        "09:00",
+        "18:00"
+      ],
+      "3": [
+        "09:00",
+        "18:00"
+      ],
+      "4": [
+        "09:00",
+        "18:00"
+      ],
+      "5": [
+        "09:00",
+        "18:00"
+      ],
+      "6": [
+        "09:00",
+        "16:00"
+      ]
+    },
+    "email": "4cobblestoneshoerepair@gmail.com",
+    "coordinates": {
+      "latitude": 38.6408,
+      "longitude": -90.5652
+    }
+  },
+  {
+    "id": "ladue",
+    "name": "Ladue",
+    "address": "8855 Ladue Road, Ladue, MO 63124",
+    "phone": "",
+    "display": "[Confirm with client]",
+    "hours": {},
+    "coordinates": {
+      "latitude": 38.6416,
+      "longitude": -90.3802
+    }
+  },
+  {
+    "id": "town-country",
+    "name": "Town & Country",
+    "address": "13943 Manchester Rd., Town & Country, MO 63011",
+    "phone": "",
+    "display": "[Confirm with client]",
+    "hours": {},
+    "coordinates": {
+      "latitude": 38.6157,
+      "longitude": -90.5051
+    }
+  }
+]

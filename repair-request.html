@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Request a Shoe Repair | Cobblestone</title>
+    <meta
+        content="Send a front-end repair inquiry to Cobblestone Shoe Repair. Select an item, add photos, choose a store and share your preferred contact details."
+        name="description" />
+    <meta content="Request a Shoe Repair | Cobblestone" property="og:title" />
+    <meta
+        content="Send a front-end repair inquiry to Cobblestone Shoe Repair. Select an item, add photos, choose a store and provide contact details."
+        property="og:description" />
+    <meta content="website" property="og:type" />
+    <meta content="https://saharrezahi34-lab.github.io/Cobblestone/repair-request.html" property="og:url" />
+    <meta content="https://saharrezahi34-lab.github.io/Cobblestone/assets/images/social-card.png" property="og:image" />
+    <meta content="1200" property="og:image:width" />
+    <meta content="630" property="og:image:height" />
+    <meta content="#2B2622" name="theme-color" />
+    <link href="https://saharrezahi34-lab.github.io/Cobblestone/assets/images/favicon.svg" rel="icon"
+        type="image/svg+xml" />
+    <link href="https://saharrezahi34-lab.github.io/Cobblestone/assets/images/favicon.ico" rel="icon"
+        type="image/x-icon" />
+    <link href="assets/css/styles.css" rel="stylesheet" />
+</head>
+
+<body class="page-request redesign-v2">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a aria-label="Cobblestone Shoe Repair home" class="brand" href="index.html">
+                <span class="brand-main">Cobblestone</span>
+                <span class="brand-sub">SHOE REPAIR</span>
+                <span class="brand-note">Family owned since 1938</span>
+            </a>
+            <button aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation"
+                class="menu-toggle">☰</button>
+            <nav aria-label="Primary navigation" class="nav" id="primary-nav">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a aria-current="page" href="repair-request.html">Repair Request</a>
+                <a href="products.html">Products</a>
+                <a href="locations.html">Locations</a>
+                <a href="about.html">About</a>
+                <a href="shoe-care-guide.html">Shoe Care Guide</a>
+                <a href="faq.html">FAQ</a>
+            </nav>
+            <div class="header-actions">
+                <a class="header-phone" href="tel:3149932145">Call (314) 993-2145</a>
+                <a class="btn" href="repair-request.html">Request a Repair ↗</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero request-masthead">
+            <div class="container">
+                <div class="breadcrumbs">Home / Repair Request</div>
+                <div class="eyebrow">A simple first step</div>
+                <h1>Tell us what needs mending.</h1>
+                <p>Share a few details before visiting. This front-end request is not a booking or repair confirmation;
+                    the store will contact you about price and timing.</p>
+            </div>
+        </section>
+
+        <section class="section request-stage">
+            <div class="container">
+                <div class="request-layout">
+                    <aside class="request-aside">
+                        <span class="eyebrow">Before you begin</span>
+                        <h2>A little detail helps us help you.</h2>
+                        <p>Share the item, the work you have in mind and the store you prefer. You can add up to three
+                            photographs to help explain the issue.</p>
+                        <ol class="request-steps">
+                            <li>
+                                <strong>01</strong>
+                                <span>Your item &amp; service</span>
+                            </li>
+                            <li>
+                                <strong>02</strong>
+                                <span>Photos &amp; description</span>
+                            </li>
+                            <li>
+                                <strong>03</strong>
+                                <span>Store &amp; drop-off day</span>
+                            </li>
+                            <li>
+                                <strong>04</strong>
+                                <span>Your contact details</span>
+                            </li>
+                        </ol>
+                        <div class="request-aside-note">This is a request only. It is not a booking or repair
+                            confirmation.</div>
+                    </aside>
+
+                    <div class="request-form-column">
+                        <form class="form-shell" id="repairForm" novalidate="">
+                            <div class="step-indicator" id="stepLabel">Step 1 of 4 · Your item</div>
+                            <div class="progress">
+                                <span id="progressFill"></span>
+                            </div>
+
+                            <section class="form-step" data-step="0">
+                                <h2>What are you bringing in?</h2>
+                                <div class="form-field">
+                                    <label class="field-label" for="repairItem">Item type</label>
+                                    <select id="repairItem" required="">
+                                        <option value="">Choose an item</option>
+                                        <option>Shoes</option>
+                                        <option>Boots</option>
+                                        <option>Purse or bag</option>
+                                        <option>Jacket</option>
+                                        <option>Belt</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="form-field">
+                                    <span class="field-label">Services you’re interested in</span>
+                                    <div class="chips" id="repairServiceChips">
+                                        <button class="chip" data-service="Shoe &amp; Boot Recrafting"
+                                            type="button">Shoe &amp; Boot Recrafting</button>
+                                        <button class="chip" data-service="Zipper Repair and Replacement"
+                                            type="button">Zipper Repair</button>
+                                        <button class="chip" data-service="Professional Shoe Shines"
+                                            type="button">Professional Shoe Shine</button>
+                                        <button class="chip" data-service="Not sure yet" type="button">Not sure
+                                            yet</button>
+                                    </div>
+                                    <p class="small-note">Choose one or more. You can remove a selection by selecting it
+                                        again.</p>
+                                </div>
+                                <div class="chips" id="selectedServices"></div>
+                            </section>
+
+                            <section class="form-step" data-step="1" hidden="">
+                                <h2>Add a few helpful details.</h2>
+                                <div class="form-field">
+                                    <label class="field-label" for="repairPhotos">Photos (up to 3 · JPG, PNG or WebP ·
+                                        max 8 MB each)</label>
+                                    <input accept="image/jpeg,image/png,image/webp" id="repairPhotos" multiple=""
+                                        type="file" />
+                                    <p class="small-note">Photos stay in this browser demonstration and are not uploaded
+                                        to a server.</p>
+                                    <div class="preview-list" id="photoPreviews"></div>
+                                    <div class="form-error" id="photoError" role="alert"></div>
+                                </div>
+                                <div class="form-field">
+                                    <label class="field-label" for="repairDescription">Describe the issue</label>
+                                    <textarea id="repairDescription" maxlength="300"
+                                        placeholder="Tell us what happened or what you would like us to look at."
+                                        rows="5"></textarea>
+                                    <div class="small-note">
+                                        <span id="charCount">0</span>/300 characters
+                                    </div>
+                                </div>
+                            </section>
+
+                            <section class="form-step" data-step="2" hidden="">
+                                <h2>Choose a store and drop-off day.</h2>
+                                <div class="form-field">
+                                    <label class="field-label" for="repairStore">Store</label>
+                                    <select id="repairStore" required="">
+                                        <option value="creve">Creve Coeur</option>
+                                        <option value="chesterfield">Chesterfield</option>
+                                    </select>
+                                </div>
+                                <div class="form-field">
+                                    <label class="field-label" for="dropDate">Preferred drop-off date</label>
+                                    <input id="dropDate" required="" type="date" />
+                                    <div class="form-error" id="dateError" role="alert"></div>
+                                </div>
+                                <div class="notice" id="selectedStoreHours">Select a date to see published store hours.
+                                </div>
+                            </section>
+
+                            <section class="form-step" data-step="3" hidden="">
+                                <h2>How can the store reach you?</h2>
+                                <div class="form-grid">
+                                    <div class="form-field">
+                                        <label class="field-label" for="customerName">Name</label>
+                                        <input autocomplete="name" id="customerName" required="" type="text" />
+                                    </div>
+                                    <div class="form-field">
+                                        <label class="field-label" for="customerEmail">Email</label>
+                                        <input autocomplete="email" id="customerEmail" required="" type="email" />
+                                    </div>
+                                    <div class="form-field">
+                                        <label class="field-label" for="customerPhone">US phone number (10
+                                            digits)</label>
+                                        <input id="customerPhone" inputmode="numeric" placeholder="3145551234"
+                                            required="" type="tel" />
+                                    </div>
+                                    <div class="form-field">
+                                        <span class="field-label">Preferred contact method</span>
+                                        <div class="chips">
+                                            <label class="chip">
+                                                <input checked="" name="contactMethod" type="radio" value="Call" /> Call
+                                            </label>
+                                            <label class="chip">
+                                                <input name="contactMethod" type="radio" value="Text" /> Text
+                                            </label>
+                                            <label class="chip">
+                                                <input name="contactMethod" type="radio" value="Email" /> Email
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <div class="form-error" id="formError" role="alert"></div>
+                            <div class="form-actions">
+                                <button class="btn btn-outline" hidden="" id="backStep" type="button">← Back</button>
+                                <button class="btn" id="nextStep" type="button">Continue →</button>
+                                <button class="btn" hidden="" id="submitRequest" type="submit">Review request ↗</button>
+                            </div>
+                            <section hidden="" id="requestSummary"></section>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a class="brand" href="index.html">
+                        <span class="brand-main" style="color:var(--cream)">Cobblestone</span>
+                        <span class="brand-sub">SHOE REPAIR</span>
+                        <span class="brand-note">Family owned since 1938</span>
+                    </a>
+                    <p style="margin-top:22px;max-width:340px">Thoughtful repair for the things you want to keep.
+                        Explore our services or find the store that works best for you.</p>
+                </div>
+                <div>
+                    <h3>Explore</h3>
+                    <div class="footer-links">
+                        <a href="services.html">Repair services</a>
+                        <a href="repair-request.html">Request a repair</a>
+                        <a href="products.html">Products</a>
+                        <a href="shoe-care-guide.html">Shoe care guide</a>
+                        <a href="faq.html">Frequently asked questions</a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Visit a store</h3>
+                    <div class="footer-links">
+                        <a href="locations.html">All four locations</a>
+                        <a href="tel:3149932145">Creve Coeur · (314) 993-2145</a>
+                        <a href="tel:6365321046">Chesterfield · (636) 532-1046</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Cobblestone Shoe Repair</span>
+                <span>Family owned and operated</span>
+            </div>
+            <div class="concept-note">Concept design prepared by Pooya Ai Agency. Not the official Cobblestone Shoe
+                Repair
+                website.</div>
+        </div>
+    </footer>
+
+    <div class="mobile-bar">
+        <a href="tel:3149932145">☎ Call</a>
+        <a href="repair-request.html">Request a Repair ↗</a>
+    </div>
+
+    <script defer="" src="assets/js/app.js"></script>
+</body>
+
+</html>
