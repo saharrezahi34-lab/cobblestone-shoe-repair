@@ -1721,14 +1721,14 @@ p,.product-group ul,.product-group li,.small-note,.muted{color:#49423b}
  content:"";
  background:
   linear-gradient(90deg,rgba(25,20,16,.92) 0%,rgba(25,20,16,.78) 42%,rgba(25,20,16,.22) 100%),
-  url("https://images.unsplash.com/photo-1769433810503-f66d3be882dc?auto=format&fit=crop&w=1200&q=68");
+  url("../images/photo(3).webp");
  background-size:cover;
  background-position:center 54%;
 }
 .page-services .page-hero:before{
  background:
   linear-gradient(90deg,rgba(30,24,19,.92),rgba(30,24,19,.55)),
-  url("https://images.unsplash.com/photo-1774702535799-4d08aec80b96?auto=format&fit=crop&w=1000&q=68");
+  url("../images/photo-1774702535799-4d08aec80b96.webp");
  background-size:cover;
  background-position:center 48%;
 }

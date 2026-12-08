@@ -41,9 +41,9 @@ Then open `http://localhost:8000` in your browser. Serving over HTTP allows the 
 
    `Concept design prepared by Pooya Ai Agency. Not the official Cobblestone Shoe Repair website.`
 
-2. **Before/after images:** fabricated comparison artwork has been removed. The interactive slider uses clearly labelled Before and After placeholders instead of presenting unverified customer results.
+2. **Before/after images:** the Home comparison uses two different, locally stored photographs: a leather boot detail and a separate photograph of polished brown dress shoes. They are illustrative references, not verified results from one Cobblestone customer repair.
 
-3. **Photography:** photo assets still require a final audit. At least one page, `shoe-care-guide.html`, contains a remote Unsplash image. All pages must be checked before claiming that every image has been downloaded and optimized locally. Approved images should be saved as WebP files under 200 KB, with their source details recorded in `CREDITS.md`.
+3. **Photography:** all image references in the HTML, CSS and JavaScript now use local files under `assets/images/`. The five supplied WebP assets are retained, and the website image files are under 200 KB. Source details are recorded in `CREDITS.md`.
 
 4. **Sitemap and robots:** the sitemap and robots files use the GitHub Pages base URL:
 
@@ -51,7 +51,7 @@ Then open `http://localhost:8000` in your browser. Serving over HTTP allows the 
 
 5. **Store finder:** the location button requests browser permission, calculates approximate straight-line distances and sorts the four store cards. Store coordinates are approximate and should be checked against the exact storefront entrances before public launch.
 
-6. **Favicon and social image:** local SVG favicon, ICO fallback and PNG social card are included.
+6. **Favicon and social image:** local WebP favicon and social card are included.
 
 7. **Products:** the project README records 26 products in `assets/js/products.json` and on the Products page.
 
@@ -70,7 +70,7 @@ Then open `http://localhost:8000` in your browser. Serving over HTTP allows the 
 
 - [x] Before and after website screenshots captured.
 - [x] Screen recording captured.
-- [ ] Check all page images and replace unapproved remote images with optimized local WebP files under 200 KB.
+- [x] Check page image references and replace remote image references with local WebP files under 200 KB.
 - [ ] Add exact image source-page URLs, creator names and licence details to `CREDITS.md`.
 - [ ] Verify the four store map pins against Google Maps, especially Chesterfield, Ladue and Town & Country.
 - [ ] Run Lighthouse on the deployed Home page in Mobile and Desktop modes. Target: 90+ in all four categories.
@@ -80,6 +80,6 @@ Then open `http://localhost:8000` in your browser. Serving over HTTP allows the 
 
 ## Photography
 
-Photographs are illustrative editorial images and must not be presented as verified customer repair results. Before final submission, check every page for remote image links and replace images with approved, locally stored WebP files where required.
+Photographs are illustrative editorial images and must not be presented as verified customer repair results. Website image references use locally stored WebP files. The Home page's boot-detail photograph is a leather reference image, not a documented damaged-shoe case; the supplied project assets did not include a clearly visible damaged shoe photograph.
 
 See `CREDITS.md` for image sources and licensing information. Do not list an image as locally stored or licence-verified until it has actually been checked.
