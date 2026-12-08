@@ -1,6 +1,3 @@
-Image assets
+Image asset policy
 
-All website photographs and brand graphics are stored locally in this folder as WebP files.
-HTML and JavaScript use paths beginning with assets/images/.
-CSS files use paths relative to assets/css/, beginning with ../images/.
-Image credits and source details are documented in the project-root CREDITS.md.
+The site currently uses clearly labelled photo placeholders rather than unverified or remotely hosted stock images. Before final submission, add approved Unsplash/Pexels photographs saved locally as WebP files under 200 KB, and record the individual source-page URL, creator and licence in the project-root CREDITS.md.

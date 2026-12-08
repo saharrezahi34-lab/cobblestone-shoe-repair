@@ -1750,3 +1750,12 @@ p,.product-group ul,.product-group li,.small-note,.muted{color:#49423b}
 }
 
 
+
+
+/* Rendering efficiency: defer off-screen section rendering without changing layout or content. */
+@supports (content-visibility: auto) {
+  main > section:not(.hero) {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 720px;
+  }
+}

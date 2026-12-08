@@ -19,31 +19,27 @@
 
     <meta content="website" property="og:type" />
     <meta content="https://saharrezahi34-lab.github.io/Cobblestone/" property="og:url" />
-    <meta content="assets/images/social-card.webp" property="og:image" />
+    <meta content="https://saharrezahi34-lab.github.io/Cobblestone/assets/images/social-card.webp" property="og:image" />
     <meta content="1200" property="og:image:width" />
     <meta content="630" property="og:image:height" />
     <meta content="#2B2622" name="theme-color" />
-
-    <link href="assets/images/favicon.webp" rel="icon"
-        type="image/svg+xml" />
-
-    <link href="assets/images/favicon.webp" rel="icon"
-        type="image/x-icon" />
 
     <!-- Google Fonts: load without CSS @import -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
+        rel="preload" as="style"
         href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
-        rel="stylesheet" />
+        onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" /></noscript>
 
-    <!-- Preload homepage hero image -->
-    <link rel="preload" as="image"
-        href="assets/images/photo(3).webp" />
+    <!-- Prioritize the local hero image for fast LCP discovery. -->
+    <link rel="preload" as="image" href="assets/images/photo(3).webp" fetchpriority="high" />
 
     <!-- Main stylesheet -->
     <link href="assets/css/styles.css" rel="stylesheet" />
+    <link rel="icon" type="image/webp" href="assets/images/favicon.webp" sizes="200x200" />
 </head>
 
 <body class="page-home redesign-v2">
@@ -169,7 +165,11 @@
 
                 <div class="image-frame">
                     <img src="assets/images/photo(3).webp"
-                        srcset="assets/images/photo(3).webp 1400w" sizes="(max-width: 700px) 100vw, 50vw" width="640" height="598"
+                        srcset="
+                            assets/images/photo(3).webp 320w,
+                            assets/images/photo(3).webp 480w,
+                            assets/images/photo(3).webp 640w
+                        " sizes="(max-width: 700px) 100vw, 50vw" width="640" height="598"
                         alt="A neighborhood shoe and repair shop with footwear and workshop details" loading="lazy"
                         decoding="async" />
                     <span class="image-caption">Made to be worn again</span>
@@ -249,14 +249,14 @@
                     class="before-after">
 
                     <div class="ba-image ba-before">
-                        <img src="assets/images/photo(1).webp"
-                            alt="Close-up reference photograph of a leather boot" loading="lazy" />
+                        <img decoding="async" src="assets/images/photo(1).webp"
+                            alt="Close-up reference photograph of a leather boot" loading="lazy" / width="1400" height="1750" />
                         <span class="ba-label">Worn leather · Reference</span>
                     </div>
 
                     <div class="ba-image ba-after" id="baAfter">
-                        <img src="assets/images/photo(3).webp"
-                            alt="Polished leather dress shoes as a restoration inspiration reference" loading="lazy" />
+                        <img decoding="async" src="assets/images/photo(3).webp"
+                            alt="Polished leather dress shoes as a restoration inspiration reference" loading="lazy" / width="1400" height="933" />
                         <span class="ba-label">Finished footwear · Reference</span>
                     </div>
 
